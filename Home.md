@@ -10,4 +10,4 @@ BucketGuard is a high-performance, dependency-free rate limiting library for Jav
 *   **[[Advanced Usage]]**: Asynchronous acquisition, burst control semantics, and contention strategies.
 *   **[[Performance]]**: Design philosophy, GCRA implementation details, and zero-allocation guarantees.
 *   **[[Cookbook]]**: Code snippets for common rate limiting patterns.
-*   **[[FAQ]]**:
+*   **[[FAQ]]**: Questions that are frequently asked or common
